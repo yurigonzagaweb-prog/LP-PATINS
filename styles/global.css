@@ -57,18 +57,28 @@ h2 {
 
 }
 
-span {
+/*span {
     font: var(--fw-sm) var(--fs-sm)/ 1.5 var(--font-family-mont);
-}
+}*/
 
 @media (width >= 80em) {
    :root {
-     /*size*/
-    --fs-h1: 4rem;
-    --fs-h2: 2.5rem;
-    --fs-btn: 1rem;
-    --fs-span: .75rem;
+        /*size*/
+        --fs-xl: 4rem;
+        --fs-lg: 2.5rem;
+        --fs-base: 1rem;
+        --fs-sm: .75rem;
 
-    --px-lg: 2rem
+        --px-lg: 2rem
+    }
+
+
+    h1 {
+        font: var(--fw-xl) var(--fs-xl)/1.25 var(--font-family-syne);
+    }
+
+    h2 {
+        font: var(--fw-lg) var(--fs-lg)/1.20 var(--font-family-syne);
+
     }
 }
