@@ -1,15 +1,20 @@
 section.hero {
-    
+    max-width: 360px;
+    width: 100%;
     margin-inline: auto;
-      
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 3rem;
+    
     
     & h1 {
         max-width: 20rem;
+        
     }
 
 
     & h1 div {
-
+        
         display: inline-block;
         overflow: hidden;
         height: 2.5rem;
@@ -33,13 +38,92 @@ section.hero {
 
     & h1 span {
         display: block;
-
         animation: slideUp 6s infinite ease;
     }
 
+     /*patins*/
+    & > div:nth-child(2) {
+        display: block;
+        width: 100%;
+        max-width: 30.5rem;
+        height: auto;  
+        aspect-ratio: 1;      
+    }
 
+        
+
+    .content {
+        order: -1;
+       
+        width: 100%;
+        height: 100%;
+        position: relative;
+
+        & img {
+            position: absolute;
+            width: 100%;
+        }
+
+        & img[src*="ellipse.svg"] {
+            width: 94%;
+            top: 3%;
+            left: 3%;
+
+            transform: translateX(400%);
+            animation: slideIn 3s 800ms ease both;
+
+        }
+
+        & img[src*="patins-image.png"] {
+            z-index: 1;
+
+            transform: translate(400%);
+            animation: slideIn 3s ease both;
+        }
+
+        & img[src*="stars-1.svg"] {
+            width: 4.5rem;
+            top: 15%;
+            z-index: 0;
+
+           
+            transform: translateX(800%);
+            animation: slideIn 3s 800ms ease both, appear 100ms 800ms both;
+
+        }
+
+        & img[src*="stars-2.svg"] {
+            width: 2.5rem;;
+            right: 0;
+            bottom: 55%;
+
+            transform: translateX(500%);
+            animation: slideIn 3s 800ms ease both, appear 100ms 800ms both;
+        }
+    }
+
+    
 }
 
+/*===========================================
+            animações - mobile
+============================================*/
+
+@keyframes slideIn {
+    50% {
+            transform: translateX(-20px);
+        }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+@keyframes apper {
+    100% {
+        opacity: 1;
+    }
+}
 
 
 @keyframes slideUp {
@@ -114,11 +198,21 @@ section.hero {
 }
 
 
-
+/*===========================================
+                versão desktop
+============================================*/
 
 
 @media (width >= 80em) {
    section.hero {
+        max-width: 1280px;
+        width: 100%;
+        margin-inline: auto;
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        justify-content: space-between;
+        
 
         margin-inline: auto;
         
@@ -153,7 +247,88 @@ section.hero {
 
             animation: slideUp 6s infinite ease;
         }
+
+        /*patins*/
+        & > div:nth-child(2) {
+            display: block;
+            width: 100%;
+            max-width: 30.5rem;
+            height: 30.5rem;
+            
+            
+        }
+
+        
+
+        .content {
+            
+            order: 0;
+            
+            width: 100%;
+            height: 100%;
+            position: relative;
+
+
+
+            & img {
+                position: absolute;
+                width: 100%;
+            }
+
+            & img[src*="ellipse.svg"] {
+                width: 94%;
+                top: 3%;
+                left: 3%;
+
+                transform: translateX(200%);
+                animation: slideIn 3s 200ms ease both;
+            }
+
+            & img[src*="patins-image.png"] {
+                z-index: 1;
+                transform: translateX(200%);
+                animation: slideIn 2s ease both;
+            }
+
+            & img[src*="stars-1.svg"] {
+                width: 5.5rem;
+                top: 30%;
+                z-index: 0;
+
+                opacity: 0;
+                transform: translateX(400%);
+                animation: slideIn 2s 800ms ease both, appear 100ms 800ms both;
+            }
+
+            & img[src*="stars-2.svg"] {
+                width: 2.5rem;;
+                right: 0;
+                bottom: 35%;
+
+                transform: translateX(400%);
+                animation: slideIn 2.2s 800ms ease both;
+            }
+        }
+       
+    
     } 
+
+    @keyframes slideIn {
+        50% {
+            transform: translateX(-20px);
+        }
+        
+        100% {
+            transform: translateX(0);
+        }
+    } 
+
+    @keyframes appear {
+        100% {
+            opacity: 1;
+        }
+    }
+
     
     @keyframes slideUp {
     /*radical static*/
