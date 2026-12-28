@@ -38,7 +38,7 @@ section.hero {
 
     & h1 span {
         display: block;
-        animation: slideUp 6s infinite ease;
+        animation: slideUp 6s 3s infinite ease;
     }
 
      /*patins*/
@@ -249,7 +249,7 @@ section.hero {
         & h1 span {
             display: block;
 
-            animation: slideUp 6s infinite ease;
+            animation: slideUp 6s 3s infinite ease;
         }
 
         /*patins*/
@@ -336,7 +336,7 @@ section.hero {
             opacity: 1;
         }
     }
-    
+
 
     /*===================================================
                     animation - h1
