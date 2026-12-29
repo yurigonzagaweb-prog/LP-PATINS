@@ -36,7 +36,7 @@
     --fs-xl: 2rem;
     --fs-lg: 1.5rem;
     --fs-base: 1rem;
-    --fs-sm: .875rem;
+    --fs-sm: .75rem;
 
     /*spacing*/
     --px-lg: 1.5rem; /*eixo X*/
@@ -67,7 +67,7 @@ h2 {
         --fs-xl: 4rem;
         --fs-lg: 2.5rem;
         --fs-base: 1rem;
-        --fs-sm: .75rem;
+        --fs-sm: .875rem;
 
         --px-lg: 2rem
     }
