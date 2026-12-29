@@ -4,7 +4,7 @@
  margin-inline: auto;
  margin-top: var(--py-sm);
 
- overflow-x: hidden;
+ 
 
 }
 
@@ -19,6 +19,6 @@
 @media (width >= 80em) {
     .container {
         --max-width: 1280px; 
-        overflow-x: hidden;  
+        
     }
 }
