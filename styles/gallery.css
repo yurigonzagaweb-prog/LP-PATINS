@@ -44,7 +44,7 @@ section.gallery {
                 height: 16rem;
                 object-fit: cover;
 
-                transition: scale 500ms ease;
+                transition: scale 800ms ease;
             }
 
             &:hover > img {
