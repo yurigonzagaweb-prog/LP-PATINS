@@ -57,13 +57,8 @@ h2 {
 
 }
 
-/*span {
-    font: var(--fw-sm) var(--fs-sm)/ 1.5 var(--font-family-mont);
-}*/
 
-body {
-    overflow-x: hidden;
-}
+
 @media (width >= 80em) {
    :root {
         /*size*/
